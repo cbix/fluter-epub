@@ -11,3 +11,9 @@ Single issue:
 ```
 make epub/fluter-015.epub
 ```
+
+All issues:
+
+```
+make all
+```
